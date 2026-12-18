@@ -1,7 +1,7 @@
 
-//Nombre y Apellido:
-//Curso: 
-//Grupo:
+//Nombre y Apellido:victor ruiz
+//Curso: 6B
+//Grupo:603
 //Taller de Programacion III
 //Departamento de Informatica - EESTn°1 - Raul Scalabrini Ortiz
 
